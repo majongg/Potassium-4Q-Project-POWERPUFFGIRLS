@@ -1,0 +1,15 @@
+body{
+  text-align:center;
+  background:linear-gradient(to right, #fff3b0, #FFB3C1, #b9fbc0, #cdb4db);
+  font-family:Arial;
+}
+
+button{
+  padding:10px;
+  margin:5px;
+  border-radius:10px;
+}
+
+input{
+  padding:10px;
+}
